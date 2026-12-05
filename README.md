@@ -33,8 +33,7 @@ I'm passionate about building scalable web applications and ERP solutions. My pr
 - 🎓 BSc in Information Systems — Addis Ababa University (2026)
 - 💻 Full-Stack & Backend Developer
 - ⚙️ Learning and building ERP solutions with **Odoo**
-- 🌱 Currently improving my skills in **Python, Odoo, NestJS, Django, and React**
-- 🤝 Open to internships, junior software engineering roles, and open-source collaboration.
+- 🌱 Currently I am **Working as an Odoo Developer**
 - 🚀 Passionate about solving real-world problems through software.
 
 ---
